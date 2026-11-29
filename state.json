@@ -41,7 +41,7 @@
       "posted_at": "2026-11-28T17:07:17.614Z"
     },
     "next_reel": {
-      "title": "Wrap presents to this 🎄 (YouTube)",
+      "title": "Wrap presents to this \ud83c\udf84 (YouTube)",
       "scheduled_at": "2026-11-29T14:00:00.000Z"
     },
     "followers": {
@@ -96,15 +96,15 @@
       },
       {
         "name": "Claude Pro subscription",
-        "amount": 60
+        "amount": 60.0
       },
       {
         "name": "KIE.ai credits (music + image generation)",
-        "amount": 40
+        "amount": 40.0
       },
       {
         "name": "Anthropic API credits",
-        "amount": 20
+        "amount": 20.0
       },
       {
         "name": "Google One 100GB storage (ADM Drive video archive)",
@@ -112,7 +112,7 @@
       },
       {
         "name": "Zernio (connected accounts)",
-        "amount": 6
+        "amount": 6.0
       }
     ]
   },
@@ -135,7 +135,7 @@
       "date": "2027-01-06",
       "type": "short",
       "style": "Fun Jazz Mix",
-      "title": "Tropical Beach Cafe Jazz – Upbeat Music for Study & Focus",
+      "title": "Tropical Beach Cafe Jazz \u2013 Upbeat Music for Study & Focus",
       "id": "7qOoTNF_CZ0"
     },
     {
@@ -149,7 +149,7 @@
       "date": "2027-01-08",
       "type": "short",
       "style": "Fun Jazz Mix",
-      "title": "Sunny Beach Cafe Jazz – Upbeat Music for Work & Focus",
+      "title": "Sunny Beach Cafe Jazz \u2013 Upbeat Music for Work & Focus",
       "id": "KDwDs7arsJA"
     },
     {
@@ -170,7 +170,7 @@
       "date": "2027-01-13",
       "type": "short",
       "style": "Fun Jazz Mix",
-      "title": "Ocean Breeze Cafe Jazz – Fresh Music for Work & Concentration",
+      "title": "Ocean Breeze Cafe Jazz \u2013 Fresh Music for Work & Concentration",
       "id": "dSG0S91MTIo"
     },
     {
@@ -184,7 +184,7 @@
       "date": "2027-01-15",
       "type": "short",
       "style": "Fun Jazz Mix",
-      "title": "Morning Beach Cafe Jazz – Bright Happy Music for Work & Study",
+      "title": "Morning Beach Cafe Jazz \u2013 Bright Happy Music for Work & Study",
       "id": "uQrN4ckiVxc"
     }
   ],
@@ -235,7 +235,7 @@
         {
           "title": "Garden Cafe Bossa Jazz - Fresh Upbeat Music for Study and Concentration",
           "views": 25,
-          "watch_hours": 5,
+          "watch_hours": 5.0,
           "avd": "12:32",
           "impressions": 327,
           "ctr": 4.3
@@ -270,10 +270,10 @@
         {
           "title": "Blue Hour Beach Jazz - Smooth Evening Cafe Music",
           "views": 5,
-          "watch_hours": 1,
+          "watch_hours": 1.0,
           "avd": "11:25",
           "impressions": 25,
-          "ctr": 4
+          "ctr": 4.0
         }
       ],
       "top_search_queries": [
@@ -297,7 +297,7 @@
         {
           "source": "External",
           "views": 18,
-          "pct": 17
+          "pct": 17.0
         },
         {
           "source": "YouTube search",
