@@ -26,36 +26,36 @@
     "tracks_sent_distrokid": 0,
     "videos_archived_drive": 0,
     "next_scheduled": null,
-    "videos_scheduled": 38
+    "videos_scheduled": 46
   },
   "social_media": {
     "status": "done",
-    "last_run": "2026-12-01T13:43:16Z",
-    "posts_instagram": 230,
-    "posts_tiktok": 230,
+    "last_run": "2026-12-02T13:50:00Z",
+    "posts_instagram": 232,
+    "posts_tiktok": 232,
     "posts_facebook": 0,
     "clips_ready": 0,
-    "posts_youtube_shorts": 232,
+    "posts_youtube_shorts": 234,
     "latest_reel": {
-      "title": "Headphones on, Christmas on \ud83c\udfb8 (TikTok, Instagram)",
-      "posted_at": "2026-11-30T17:06:10.748Z"
+      "title": "Smooth holiday jazz to get things done (Instagram)",
+      "posted_at": "2026-12-01T17:04:06.393Z"
     },
     "next_reel": {
-      "title": "The Christmas cafe sound you didn't know you needed (YouTube)",
-      "scheduled_at": "2026-12-01T14:00:00.000Z"
+      "title": "Christmas jazz guitar + coffee = perfect morning (YouTube)",
+      "scheduled_at": "2026-12-02T14:00:00.000Z"
     },
     "followers": {
       "instagram": 54,
-      "tiktok": 97,
-      "youtube": 43
+      "tiktok": 98,
+      "youtube": 45
     }
   },
   "analytics": {
     "status": "done",
-    "last_run": "2026-12-01T13:43:16",
-    "total_views": 11263,
+    "last_run": "2026-12-02T13:43:38",
+    "total_views": 11403,
     "total_watch_hours": 158.9,
-    "subscribers": 43,
+    "subscribers": 45,
     "weekly_views": 196,
     "avg_ctr": 2.3,
     "revenue_usd": 0,
@@ -67,7 +67,7 @@
       "id": "gj9ajNzzSx8",
       "title": "Christmas Smooth Jazz Guitar - Feel Good Holiday Music for Work and Focus",
       "published_at": "2026-11-30T13:00:00Z",
-      "views": 11,
+      "views": 12,
       "url": "https://youtube.com/watch?v=gj9ajNzzSx8",
       "thumbnail": "https://i.ytimg.com/vi/gj9ajNzzSx8/mqdefault.jpg"
     },
@@ -146,46 +146,46 @@
       "id": "_BE4sIHZCDM"
     },
     {
-      "date": "2027-01-04",
+      "date": "2026-12-12",
       "type": "long",
-      "style": "Acoustic Guitar Jazz",
-      "title": "Acoustic Jazz Guitar Cafe - Upbeat Guitar Music for Work and Focus",
-      "id": "P-9T2m6KBdw"
+      "style": "Christmas Guitar Jazz",
+      "title": "Fireside Christmas Acoustic Guitar - Feel Good Holiday Jazz for Study and Focus",
+      "id": "j492FcjAwr8"
     },
     {
-      "date": "2027-01-06",
-      "type": "short",
-      "style": "Fun Jazz Mix",
-      "title": "Tropical Beach Cafe Jazz \u2013 Upbeat Music for Study & Focus",
-      "id": "7qOoTNF_CZ0"
-    },
-    {
-      "date": "2027-01-07",
+      "date": "2026-12-14",
       "type": "long",
-      "style": "Acoustic Guitar Jazz",
-      "title": "Morning Coffee Acoustic Jazz Guitar - Upbeat Groove for Your Work Session",
-      "id": "h5rpah8Ft6w"
+      "style": "Christmas Guitar Jazz",
+      "title": "Holiday Market Jazz Guitar - Happy Smooth Christmas Music for Work",
+      "id": "UC0tH0b0Jus"
     },
     {
-      "date": "2027-01-08",
-      "type": "short",
-      "style": "Fun Jazz Mix",
-      "title": "Sunny Beach Cafe Jazz \u2013 Upbeat Music for Work & Focus",
-      "id": "KDwDs7arsJA"
-    },
-    {
-      "date": "2027-01-09",
+      "date": "2026-12-17",
       "type": "long",
-      "style": "Acoustic Guitar Jazz",
-      "title": "Feel Good Acoustic Jazz Guitar - Happy Cafe Music for Deep Work",
-      "id": "GfL6V1cpbWA"
+      "style": "Christmas Guitar Jazz",
+      "title": "Christmas Week Acoustic Jazz Guitar - Upbeat Cafe Music for Wrapping and Working",
+      "id": "wBwqRIcck0g"
     },
     {
-      "date": "2027-01-11",
+      "date": "2026-12-19",
       "type": "long",
-      "style": "Acoustic Guitar Jazz",
-      "title": "Bright Morning Acoustic Jazz Guitar - Happy Coffee Shop Music for Work",
-      "id": "lKAAvmORCS4"
+      "style": "Christmas Guitar Jazz",
+      "title": "Christmas Tree Cafe Jazz Guitar - Feel Good Smooth Holiday Music for Focus",
+      "id": "X82NmIcD3a4"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "long",
+      "style": "Christmas Guitar Jazz",
+      "title": "Christmas Morning Acoustic Guitar - Happy Holiday Jazz for Coffee and Family",
+      "id": "sR5to2STOHU"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "long",
+      "style": "Christmas Guitar Jazz",
+      "title": "Christmas Eve Jazz Guitar - Upbeat Smooth Holiday Music for a Cozy Night In",
+      "id": "18e3WYKiiuI"
     }
   ],
   "channel_intelligence": {
