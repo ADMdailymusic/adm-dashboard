@@ -26,36 +26,36 @@
     "tracks_sent_distrokid": 0,
     "videos_archived_drive": 0,
     "next_scheduled": null,
-    "videos_scheduled": 46
+    "videos_scheduled": 45
   },
   "social_media": {
     "status": "done",
-    "last_run": "2026-12-03T13:43:40Z",
-    "posts_instagram": 234,
-    "posts_tiktok": 234,
+    "last_run": "2026-12-04T13:42:23Z",
+    "posts_instagram": 236,
+    "posts_tiktok": 236,
     "posts_facebook": 0,
     "clips_ready": 0,
-    "posts_youtube_shorts": 236,
+    "posts_youtube_shorts": 238,
     "latest_reel": {
-      "title": "Smooth Christmas guitar for your work session (YouTube)",
-      "posted_at": "2026-12-02T17:00:00.000Z"
+      "title": "Christmas guitar + coffee = perfect morning (YouTube)",
+      "posted_at": "2026-12-03T17:00:00.000Z"
     },
     "next_reel": {
-      "title": "Cozy cafe, Christmas lights, acoustic guitar (YouTube)",
-      "scheduled_at": "2026-12-03T14:00:00.000Z"
+      "title": "Christmas guitar for your work session (YouTube)",
+      "scheduled_at": "2026-12-04T14:00:00.000Z"
     },
     "followers": {
       "instagram": 54,
-      "tiktok": 98,
-      "youtube": 46
+      "tiktok": 100,
+      "youtube": 45
     }
   },
   "analytics": {
     "status": "done",
-    "last_run": "2026-12-03T13:43:40",
-    "total_views": 11577,
+    "last_run": "2026-12-04T13:42:23",
+    "total_views": 11816,
     "total_watch_hours": 158.9,
-    "subscribers": 46,
+    "subscribers": 45,
     "weekly_views": 196,
     "avg_ctr": 2.3,
     "revenue_usd": 0,
@@ -64,18 +64,18 @@
     "last_result": "success",
     "total_videos": 0,
     "latest_video": {
-      "id": "gj9ajNzzSx8",
-      "title": "Christmas Smooth Jazz Guitar - Feel Good Holiday Music for Work and Focus",
-      "published_at": "2026-11-30T13:00:00Z",
-      "views": 14,
-      "url": "https://youtube.com/watch?v=gj9ajNzzSx8",
-      "thumbnail": "https://i.ytimg.com/vi/gj9ajNzzSx8/mqdefault.jpg"
-    },
-    "next_scheduled": {
       "id": "S0V4Qyk7j3U",
       "title": "Cozy Christmas Cafe Guitar - Happy Acoustic Jazz for a Festive Morning",
-      "scheduled_at": "2026-12-03T14:00:00Z",
-      "url": "https://youtube.com/watch?v=S0V4Qyk7j3U"
+      "published_at": "2026-12-03T13:00:00Z",
+      "views": 57,
+      "url": "https://youtube.com/watch?v=S0V4Qyk7j3U",
+      "thumbnail": "https://i.ytimg.com/vi/S0V4Qyk7j3U/mqdefault.jpg"
+    },
+    "next_scheduled": {
+      "id": "nQSSwCe8k1w",
+      "title": "Christmas Coffee Shop Jazz Guitar - Upbeat Smooth Holiday Music for Deep Work",
+      "scheduled_at": "2026-12-05T14:00:00Z",
+      "url": "https://youtube.com/watch?v=nQSSwCe8k1w"
     },
     "watch_hours_28d": 34.5,
     "public_videos": 185,
@@ -117,13 +117,6 @@
     ]
   },
   "upcoming_releases": [
-    {
-      "date": "2026-12-03",
-      "type": "long",
-      "style": "Christmas Guitar Jazz",
-      "title": "Cozy Christmas Cafe Guitar - Happy Acoustic Jazz for a Festive Morning",
-      "id": "S0V4Qyk7j3U"
-    },
     {
       "date": "2026-12-05",
       "type": "long",
@@ -186,6 +179,13 @@
       "style": "Christmas Guitar Jazz",
       "title": "Christmas Eve Jazz Guitar - Upbeat Smooth Holiday Music for a Cozy Night In",
       "id": "18e3WYKiiuI"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "long",
+      "style": "Winter Guitar Jazz",
+      "title": "Winter Cafe Jazz Guitar - Fresh Upbeat Music for Work and Focus",
+      "id": "ah4dn0K1Xug"
     }
   ],
   "channel_intelligence": {
