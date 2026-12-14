@@ -30,33 +30,33 @@
   },
   "social_media": {
     "status": "done",
-    "last_run": "2026-12-13T13:38:07Z",
-    "posts_instagram": 254,
-    "posts_tiktok": 254,
+    "last_run": "2026-12-14T13:37:24Z",
+    "posts_instagram": 256,
+    "posts_tiktok": 256,
     "posts_facebook": 0,
     "clips_ready": 0,
-    "posts_youtube_shorts": 256,
+    "posts_youtube_shorts": 258,
     "latest_reel": {
-      "title": "Christmas guitar for your work session (YouTube)",
-      "posted_at": "2026-12-12T17:00:00.000Z"
+      "title": "Fingerstyle Christmas jazz to get things done (YouTube)",
+      "posted_at": "2026-12-13T17:00:00.000Z"
     },
     "next_reel": {
-      "title": "Acoustic Christmas groove for a good day (YouTube)",
-      "scheduled_at": "2026-12-13T14:00:00.000Z"
+      "title": "Christmas guitar for your work session (YouTube)",
+      "scheduled_at": "2026-12-14T14:00:00.000Z"
     },
     "followers": {
-      "instagram": 56,
+      "instagram": 55,
       "tiktok": 102,
       "youtube": 50
     }
   },
   "analytics": {
     "status": "done",
-    "last_run": "2026-12-13T13:38:07",
-    "total_views": 13334,
+    "last_run": "2026-12-14T13:37:24",
+    "total_views": 13447,
     "total_watch_hours": 158.9,
-    "subscribers": 50,
-    "weekly_views": 1217,
+    "subscribers": 51,
+    "weekly_views": 1067,
     "avg_ctr": 2.3,
     "revenue_usd": 0,
     "top_video_title": null,
@@ -67,7 +67,7 @@
       "id": "j492FcjAwr8",
       "title": "Fireside Christmas Acoustic Guitar - Feel Good Holiday Jazz for Study and Focus",
       "published_at": "2026-12-12T13:00:00Z",
-      "views": 39,
+      "views": 48,
       "url": "https://youtube.com/watch?v=j492FcjAwr8",
       "thumbnail": "https://i.ytimg.com/vi/j492FcjAwr8/mqdefault.jpg"
     },
@@ -189,222 +189,240 @@
     }
   ],
   "channel_intelligence": {
-    "updated": "2026-12-07",
-    "state_of_channel": "Nov 30-Dec 6 was the best week in channel history: 1,217 views (+521% WoW from 196), 33.5 watch hrs (from 2.1), +7 subs (49 total), 8,096 impressions (3.3x) at 1.9% CTR (from 0.8%). Two engines fired together: Christmas reels pulled 832 Shorts-feed views (68%), and holiday longs rebuilt suggested traffic to 140 views / 20.2 hrs (60% of watch time) from 12 / 1.1. Cozy Christmas Cafe Guitar (Thu) 85 views / 12.3 hrs / 3.2% CTR / 9:24 AVD and Christmas Coffee Shop (Sat) 70 / 10.0 hrs in 2 days. 28-day views now 1.7K, 48-hr views 433. Weak spot: Shorts convert poorly - 832 Shorts views, only 4.5 watch hrs and few subs. Single most important thing: keep the holiday-long + Christmas-reel machine running untouched through Dec 25 and push Shorts viewers to the longs.",
+    "updated": "2026-12-14",
+    "state_of_channel": "Dec 7-13 cooled off the record week: 1,067 views (-12% from 1,217), 25.6 watch hrs (-24% from 33.5), +2 subs (51 total, from +7), 7,229 impressions (-11%), CTR 1.2% (from 1.9%), AVD 3:11. Shorts feed held at 801 views (75%) and its watch time rose to 7.9 hrs (from 4.5); suggested fell to 88 views / 13.3 hrs (from 140 / 20.2) but still drives 52% of watch time at 9:25 AVD. Daily Shorts views slid from ~210 (Dec 8) to ~75/day (Dec 11-13). Thu/Sat holiday longs average 59 views vs 28.5 for Mon holiday longs. Search shows 2,419 impressions at 0.5% CTR. Single most important thing: keep holiday longs feeding suggested through Dec 26, and keep reels posting past Dec 24 - after the 22 Xmas clips run out, the posting queue has nothing left (Jan clips sit in a folder the poster does not read).",
     "what_works": [
-      "HOLIDAY LONGS REVIVED SUGGESTED: suggested 140 views / 20.2 hrs (60% of watch time, 8:42 AVD) vs 12 / 1.1 last week. Cozy Christmas Cafe Guitar 12.3 hrs, Christmas Coffee Shop 10.0 hrs - 67% of all watch time from 2 videos.",
-      "CHRISTMAS REELS: Shorts feed 832 views (68% of channel). Top 4 reels 122/121/107/105 - every top-12 video this week except 2 longs is a Christmas reel.",
-      "REEL CAPTION FORMULAS: 'for your work session' (122, 107, 82), '+ coffee = perfect morning' (121), 'cafe sound you didn't know you needed' (105) vs 'Wrap presents to this' 11 - 10x gap, 3rd week running.",
-      "HOLIDAY LONG CTR: all 4 Christmas longs 2.7-3.6% CTR vs channel 1.9%; Christmas Guitar Jazz now top long style at 51.2 avg views (4) over Fun Jazz Mix 49.8 (9).",
-      "BRIGHT TITLE WORDS (lifetime longs): 'upbeat' 55.7 avg (6), 'happy' 47.3 (6), 'morning' 44.9 (8) vs 'cozy' 24.7, 'rain' 14.8, 'night' 9.2. Sat longs avg 42.0 vs Thu 22.9."
+      "THU/SAT HOLIDAY LONGS: Thu avg 61.5 (Cozy 85, Lights 38) and Sat 56.3 (Coffee Shop 89, Acoustic 41, Fireside 39 in 2 days) vs Mon 28.5 (Smooth Feel Good 32, Snowy Morning 25).",
+      "SUGGESTED = WATCH TIME: 88 views produced 13.3 hrs (52% of watch time, 9:25 AVD); Shorts feed needed 801 views for 7.9 hrs. Fireside 12:19 AVD / 7.9 hrs, Christmas Lights 10:04 / 5.2 hrs.",
+      "REEL CAPTIONS: 'cafe sound you didn't know you needed' 140, 'Smooth Christmas guitar for your work session' 111, 'Cozy cafe, Christmas lights, acoustic guitar' 92 vs 'Wrap presents to this' 24, 'Headphones on, Christmas on' 42. '+ coffee = perfect morning' keeps viewers longest (3:22 AVD, 1.6 hrs).",
+      "BRIGHT TITLE WORDS (lifetime longs): 'fresh' 73.5 (2), 'upbeat' 60.5 (6), 'happy' 48.3 (6) vs 'cozy' 25.6 (7), 'rain' 14.8, 'night' 9.2.",
+      "GUITAR CHRISTMAS STYLE: Christmas Guitar Jazz now 49.9 avg over 7 longs, level with Fun Jazz Mix 49.8 and 2-3x Soft Bossa 16.5 / Piano Trio 23.9."
     ],
     "next_moves": [
-      "FUNNEL SHORTS INTO LONGS: 832 Shorts views produced 4.5 watch hrs; set each Christmas reel's related-video link to the matching holiday long (Cozy Christmas Cafe / Christmas Coffee Shop) and pin a comment pointing there.",
-      "CHECK THE MON NOV 30 LONG'S OPENING: 'Christmas Smooth Jazz Guitar - Feel Good' got 3.4% CTR but 3:06 AVD / 0.8 hrs vs 9:24 / 12.3 hrs for the Thu long. Front-load the strongest track on the remaining 'smooth' holiday renders (Dec 10, 14, 19, 24).",
-      "TOP UP CHRISTMAS CLIPS: 30 unposted Xmas clips = ~15 days at 2/day, runs out ~Dec 21. Render 8-10 more from the Cozy/Coffee Shop longs to cover through Dec 25, then switch to the Jan queue (18 files).",
-      "ADD WINNING SEARCH TERMS to holiday long tags/descriptions: 'best smooth jazz' (5 views, 2.2 hrs), 'christmas jazz guitar' (14:05 AVD), 'guitar advent calendar' (4).",
-      "PLAN JANUARY ON THE SAME FORMULA: bright/upbeat guitar longs + 'work session'/'perfect morning' reels; New Year longs (Dec 31, Jan 2) are the bridge."
+      "KEEP REELS POSTING PAST DEC 24: 22 unposted Xmas clips = ~11 days at 2/day. post_daily.py only reads Social Clips/Queue, and the 18 New Year/Jan clips sit in Queue_Jan2027. Move them into Queue before Dec 24 (needs Uri's OK) and render ~10 more Acoustic Guitar Jazz clips to cover Jan 4 launch week.",
+      "FIX SEARCH CTR: 2,419 search impressions at 0.5% CTR, 0:36 AVD. Put the exact phrases people searched ('Christmas Jazz Guitar', 'Acoustic', 'Smooth Jazz Guitar Instrumental') at the front of the remaining holiday titles (Dec 17-28).",
+      "MONDAY HOLIDAY LONGS ARE HALF THE THU/SAT LEVEL (28.5 vs ~59): today's 'Holiday Market' and Dec 21 'Christmas Morning' use 'Happy', a winning word. If Dec 14 stays under ~30 views by Thursday, swap Dec 28's 'Feel Good Winter' title to 'Upbeat'/'Happy'.",
+      "LINK SHORTS TO LONGS: Shorts feed 801 views but suggested watch hrs are falling (20.2 -> 13.3). Point the top 3 reels' related-video link at Fireside / Christmas Lights (the best AVD longs this week).",
+      "PLAN THE POST-CHRISTMAS DROP: holiday views will fall after Dec 25. Bridge with the Dec 26-Jan 2 'Fresh/Upbeat' winter + New Year longs, then the Acoustic Guitar Jazz run from Jan 4."
     ],
     "suno_prompts": [
-      "Happy cozy acoustic Christmas jazz guitar, warm nylon and steel-string guitars trading festive melodies, upright bass, soft brushed drums, light sleigh bells, crackling coffee shop warmth, cheerful holiday morning mood, no vocals, instrumental only, strong melodic opening, steady medium tempo, consistent energy throughout, for work and focus",
-      "Upbeat winter cafe jazz guitar, clean hollow-body electric guitar over a light swing groove, warm Rhodes, upright bass, brushed snare, bright fresh snowy-morning energy, no vocals, instrumental only, even dynamics, no sudden changes, for your work session",
-      "Fresh start New Year acoustic jazz guitar, bright fingerstyle guitar over gentle bossa groove, upright bass, shaker, positive feel-good morning energy, no vocals, instrumental only, consistent groove, for study and getting things done"
+      "Upbeat acoustic jazz guitar cafe, warm fingerstyle steel-string and nylon guitars trading bright melodies, upright bass, brushed snare, light shaker, sunny fresh-start morning energy, no vocals, instrumental only, strong melodic opening, steady medium tempo, consistent energy throughout, for your work session",
+      "Happy coffee shop jazz guitar, clean hollow-body electric guitar over a light swing groove, warm Rhodes, upright bass, brushed drums, feel-good bright winter morning, no vocals, instrumental only, even dynamics, no sudden changes, for focus and getting things done",
+      "Fresh upbeat bossa jazz guitar, bright acoustic guitar over gentle bossa nova groove, upright bass, soft percussion, positive New Year morning mood, no vocals, instrumental only, consistent groove, 90-120 minute flow, for study and deep work"
     ],
-    "suno_rules": "Data-backed rules, updated 2026-12-07: (1) ALWAYS 'instrumental / no vocals'. (2) CONSISTENT ENERGY + STRONG OPENING - suggested drove 60% of watch time this week at 8:42 AVD; the one holiday long with a 3:06 AVD earned 0.8 hrs vs 12.3 hrs. (3) FUN/UPBEAT beats SOFT: Christmas Guitar 51.2 / Fun Jazz Mix 49.8 / Fun Bossa 45.3 avg vs Soft Bossa 16.5 / Piano Trio 23.9. (4) BRIGHT WORDS: 'upbeat' longs 55.7 avg, 'happy' 47.3, 'morning' 44.9 vs 'night' 9.2, 'rain' 14.8. (5) NAME THE GUITAR - guitar reels and Christmas guitar longs are the top performers 4 weeks running. (6) ACTION CLOSER: 'for your work session' / 'perfect morning'. (7) SEASONAL works: Christmas longs 2.7-3.6% CTR vs channel 1.9%; Christmas reels 832 Shorts views. (8) 90-120 min runtimes. (9) Thumbnail font still untagged - effect unmeasured.",
+    "suno_rules": "Data-backed rules, updated 2026-12-14: (1) ALWAYS 'instrumental / no vocals'. (2) STRONG OPENING + CONSISTENT ENERGY - suggested drives 52% of watch time at 9:25 AVD; Fireside 12:19 AVD vs Snowy Morning 5:47. (3) FUN/UPBEAT beats SOFT: Christmas Guitar 49.9 / Fun Jazz Mix 49.8 / Fun Bossa 45.3 avg vs Soft Bossa 16.5 / Piano Trio 23.9. (4) BRIGHT WORDS: 'fresh' 73.5, 'upbeat' 60.5, 'happy' 48.3 vs 'cozy' 25.6, 'rain' 14.8, 'night' 9.2. (5) NAME THE GUITAR - Christmas guitar longs and guitar reels lead 5 weeks running. (6) ACTION CLOSER: 'for your work session' / 'perfect morning' (reels 111-140 views; '+coffee = perfect morning' 3:22 AVD). (7) SEASONAL lifts CTR but fades - plan non-seasonal guitar for January. (8) 90-120 min runtimes. (9) Thumbnail font still untagged - effect unmeasured.",
     "deep_analytics": {
-      "period": "2026-11-30 to 2026-12-06",
-      "source": "YouTube Studio advanced mode via Chrome (Analytics API: oauth2/googleapis blocked by egress allowlist from both Mac VM and cloud; token_analytics.json expired Aug 23)",
-      "views_7d": 1217,
-      "watch_hours": 33.5,
-      "subscribers_net": 7,
-      "impressions": 8096,
-      "ctr": 1.9,
-      "avg_view_duration": "3:29",
+      "period": "2026-12-07 to 2026-12-13",
+      "source": "YouTube Studio advanced mode via Chrome (Analytics API path still blocked: oauth2/googleapis egress; token_analytics.json expired Aug 23)",
+      "views_7d": 1067,
+      "watch_hours": 25.6,
+      "subscribers_net": 2,
+      "impressions": 7229,
+      "ctr": 1.2,
+      "avg_view_duration": "3:11",
       "per_video_top": [
         {
-          "title": "Christmas guitar for your work session (reel)",
-          "views": 122,
-          "watch_hours": 0.7,
-          "impressions": 150,
-          "ctr": 0.0,
-          "avd": "0:43"
-        },
-        {
-          "title": "Christmas jazz guitar + coffee = perfect morning (reel)",
-          "views": 121,
-          "watch_hours": 0.4,
-          "impressions": 420,
-          "ctr": 0.5,
-          "avd": "0:24"
+          "title": "The Christmas cafe sound you didn't know you needed (reel)",
+          "views": 140,
+          "watch_hours": 0.8,
+          "impressions": 129,
+          "ctr": 0.8,
+          "avd": "0:53"
         },
         {
           "title": "Smooth Christmas guitar for your work session (reel)",
-          "views": 107,
-          "watch_hours": 0.5,
-          "impressions": 266,
-          "ctr": 0.4,
-          "avd": "0:48"
-        },
-        {
-          "title": "The Christmas cafe sound you didn't know you needed (reel)",
-          "views": 105,
-          "watch_hours": 0.4,
-          "impressions": 124,
-          "ctr": 0.8,
-          "avd": "0:45"
-        },
-        {
-          "title": "Cozy Christmas Cafe Guitar - Happy Acoustic Jazz (long, Thu Dec 3)",
-          "views": 85,
-          "watch_hours": 12.3,
-          "impressions": 1928,
-          "ctr": 3.2,
-          "avd": "9:24"
-        },
-        {
-          "title": "Christmas Coffee Shop Jazz Guitar - Upbeat Smooth (long, Sat Dec 5)",
-          "views": 70,
-          "watch_hours": 10.0,
-          "impressions": 1910,
-          "ctr": 2.7,
-          "avd": "9:16"
-        },
-        {
-          "title": "Christmas Smooth Jazz Guitar - Feel Good Holiday (long, Mon Nov 30)",
-          "views": 26,
-          "watch_hours": 0.8,
-          "impressions": 291,
-          "ctr": 3.4,
-          "avd": "3:06"
-        },
-        {
-          "title": "Christmas Acoustic Jazz Guitar - Upbeat Holiday Cafe (long, Sat Nov 28)",
-          "views": 18,
-          "watch_hours": 3.2,
+          "views": 111,
+          "watch_hours": 0.7,
           "impressions": 223,
-          "ctr": 3.6,
-          "avd": "16:08"
+          "ctr": 0.5,
+          "avd": "0:59"
+        },
+        {
+          "title": "Cozy cafe, Christmas lights, acoustic guitar (reel)",
+          "views": 92,
+          "watch_hours": 0.6,
+          "impressions": 300,
+          "ctr": 1.0,
+          "avd": "1:33"
+        },
+        {
+          "title": "Christmas jazz guitar + coffee = perfect morning (reel)",
+          "views": 76,
+          "watch_hours": 1.6,
+          "impressions": 290,
+          "ctr": 0.0,
+          "avd": "3:22"
+        },
+        {
+          "title": "Christmas guitar for your work session (reel)",
+          "views": 59,
+          "watch_hours": 0.5,
+          "impressions": 93,
+          "ctr": 0.0,
+          "avd": "1:27"
+        },
+        {
+          "title": "Fireside Christmas Acoustic Guitar - Feel Good Holiday Jazz (long, Sat Dec 12)",
+          "views": 48,
+          "watch_hours": 7.9,
+          "impressions": 1397,
+          "ctr": 1.9,
+          "avd": "12:19"
+        },
+        {
+          "title": "Christmas Lights Jazz Guitar - Groovy Smooth Holiday (long, Thu Dec 10)",
+          "views": 39,
+          "watch_hours": 5.2,
+          "impressions": 1005,
+          "ctr": 2.4,
+          "avd": "10:04"
+        },
+        {
+          "title": "Snowy Morning Christmas Guitar - Fresh Acoustic (long, Mon Dec 7)",
+          "views": 28,
+          "watch_hours": 2.4,
+          "impressions": 1195,
+          "ctr": 1.0,
+          "avd": "5:47"
         },
         {
           "title": "Wrap presents to this (reel)",
-          "views": 11,
-          "watch_hours": 0.0,
-          "impressions": 16,
+          "views": 24,
+          "watch_hours": 0.1,
+          "impressions": 7,
           "ctr": 0.0,
-          "avd": "0:12"
+          "avd": "0:29"
         },
         {
-          "title": "ADM Daily Music Live Stream",
+          "title": "Christmas Coffee Shop Jazz Guitar - Upbeat Smooth (long, Sat Dec 5)",
+          "views": 20,
+          "watch_hours": 1.8,
+          "impressions": 172,
+          "ctr": 4.1,
+          "avd": "8:05"
+        },
+        {
+          "title": "Christmas Smooth Jazz Guitar - Feel Good Holiday (long, Mon Nov 30)",
           "views": 9,
           "watch_hours": 0.1,
-          "impressions": 40,
-          "ctr": 5.0,
-          "avd": "2:02"
+          "impressions": 46,
+          "ctr": 6.5,
+          "avd": "0:43"
         }
       ],
       "top_search_queries": [
         {
-          "query": "best smooth jazz",
-          "views": 5,
-          "watch_hours": 2.2
-        },
-        {
-          "query": "adm music",
-          "views": 4
-        },
-        {
-          "query": "guitar advent calendar",
-          "views": 4
-        },
-        {
-          "query": "#cafesound",
+          "query": "acoustic groove",
           "views": 3
         },
         {
           "query": "christmas jazz guitar",
-          "views": 2,
-          "avd": "14:05"
+          "views": 1
         },
         {
-          "query": "acoustic groove",
-          "views": 2
+          "query": "smooth jazz guitar instrumental",
+          "views": 1
         },
         {
-          "query": "canciones navidenas en guitarra",
-          "views": 2
+          "query": "work session",
+          "views": 1
+        },
+        {
+          "query": "acoustic christmas",
+          "views": 1
+        },
+        {
+          "query": "adm music",
+          "views": 1
+        },
+        {
+          "query": "coffee songs",
+          "views": 1
+        },
+        {
+          "query": "navidad guitarra",
+          "views": 1
+        },
+        {
+          "query": "swiateczna muzyka instrumentalna",
+          "views": 1
         }
       ],
       "top_traffic_sources": [
         {
           "source": "Shorts feed",
-          "views": 832,
-          "pct": 68.4,
-          "watch_hours": 4.5
+          "views": 801,
+          "pct": 75.1,
+          "watch_hours": 7.9,
+          "avd": "1:26"
         },
         {
           "source": "YouTube search",
-          "views": 147,
-          "pct": 12.1,
-          "watch_hours": 2.6,
-          "impressions": 2760,
-          "ctr": 0.8
+          "views": 117,
+          "pct": 11.0,
+          "watch_hours": 0.4,
+          "impressions": 2419,
+          "ctr": 0.5,
+          "avd": "0:36"
         },
         {
           "source": "Suggested videos",
-          "views": 140,
-          "pct": 11.5,
-          "watch_hours": 20.2,
-          "impressions": 4114,
-          "ctr": 2.9,
-          "avd": "8:42"
+          "views": 88,
+          "pct": 8.3,
+          "watch_hours": 13.3,
+          "impressions": 3635,
+          "ctr": 1.9,
+          "avd": "9:25"
         },
         {
           "source": "Browse features",
-          "views": 42,
-          "pct": 3.5,
-          "watch_hours": 2.6,
-          "impressions": 218,
-          "ctr": 4.6,
-          "avd": "9:44"
+          "views": 33,
+          "pct": 3.1,
+          "watch_hours": 1.1,
+          "impressions": 222,
+          "ctr": 1.8,
+          "avd": "6:06"
+        },
+        {
+          "source": "Direct or unknown",
+          "views": 9,
+          "watch_hours": 0.5
         },
         {
           "source": "Other YouTube features",
-          "views": 20,
-          "pct": 1.6,
-          "watch_hours": 1.5
+          "views": 9,
+          "watch_hours": 1.7,
+          "avd": "16:45"
+        },
+        {
+          "source": "External",
+          "views": 6,
+          "watch_hours": 0.7
         },
         {
           "source": "Channel pages",
-          "views": 17,
-          "pct": 1.4,
-          "impressions": 986,
+          "views": 2,
+          "impressions": 916,
           "ctr": 0.1
         }
-      ],
-      "context_28d": {
-        "views": 1700,
-        "watch_hours": 72.1,
-        "subs": 11,
-        "total_subscribers": 49,
-        "views_48h": 433
-      }
+      ]
     }
   },
   "social_intelligence": {
-    "updated": "2026-12-07",
-    "state_of_socials": "Followers 201 (+8): TikTok 100 (+4), Instagram 54 (+0), YouTube 47 per Zernio (Studio 49, +6). Cadence is healthy: 14 posts per platform this week (published totals YT Shorts 242 / TikTok 240 / IG 240, up from 228/226/226), and YouTube Shorts feed delivered 832 views (68% of channel views, from 109). Queue: 278 files, 56 Christmas clips with 30 unposted - ~15 days at 2/day, runs dry around Dec 21; Jan 2027 queue holds 18. Pinterest still 'not enough data' (Nov 5-Dec 5). Single most important thing: render ~8-10 more Christmas clips so posting doesn't stall before Dec 25, and route Shorts viewers to the holiday longs.",
+    "updated": "2026-12-14",
+    "state_of_socials": "Followers 208 (+7): TikTok 102 (+2), Instagram 56 (+2), YouTube 50 per Zernio (Studio 51, +2). Cadence steady: 14 posts per platform again this week (totals YT Shorts 256 / TikTok 254 / IG 254, from 242/240/240). YouTube Shorts feed delivered 801 views (75% of channel) and 7.9 watch hrs (from 4.5), but daily Shorts views slid from ~210 (Dec 8) to ~75 (Dec 11-13). Queue: 284 files, only 22 unposted - all Christmas clips, ~11 days at 2/day, so posting runs dry around Dec 24. The 18 New Year/Jan clips sit in Queue_Jan2027, which post_daily.py does not read. Pinterest still 'not enough data' (Nov 11-Dec 11). Single most important thing: get clips into Queue before Dec 24 so posting does not stop over the holidays.",
     "whats_out": [
-      "Zernio: Christmas reels 2/day on TikTok, IG, YT Shorts since Nov 28 (latest 'Christmas guitar for your work session', Dec 5-6).",
-      "YT Shorts top reels this week: 'Christmas guitar for your work session' 122, 'Christmas jazz guitar + coffee = perfect morning' 121, 'Smooth Christmas guitar for your work session' 107, 'The Christmas cafe sound you didn't know you needed' 105.",
-      "Queue: 30 unposted Xmas clips (Acoustic + Smooth) + 18 in Queue_Jan2027.",
-      "Pinterest: signed in, 'not enough data' for 6+ weeks - no measurable clicks."
+      "Zernio: Christmas reels 2/day on TikTok, IG, YT Shorts (latest 'Christmas guitar for your work session' Dec 12; 'Acoustic Christmas groove for a good day' Dec 13).",
+      "YT Shorts top reels Dec 7-13: 'The Christmas cafe sound you didn't know you needed' 140, 'Smooth Christmas guitar for your work session' 111, 'Cozy cafe, Christmas lights, acoustic guitar' 92, '+ coffee = perfect morning' 76 (3:22 AVD).",
+      "Queue: 22 unposted Xmas clips in Queue; 0 non-Xmas unposted; 18 in Queue_Jan2027 (not picked up automatically).",
+      "Pinterest: signed in, 'not enough data' for 7+ weeks - no measurable clicks."
     ],
     "suggestions": [
-      "RENDER 8-10 MORE CHRISTMAS CLIPS from Cozy Christmas Cafe + Christmas Coffee Shop longs (this week's top 2) to cover Dec 21-25.",
-      "USE ONLY THE WINNING CAPTION FORMULAS on remaining reels: 'for your work session' / '+ coffee = perfect morning' / 'cafe sound you didn't know you needed' (105-122 views) - 'Wrap presents to this' got 11.",
-      "LINK EVERY YT SHORT TO A HOLIDAY LONG (related video) - 832 Shorts views produced only 4.5 watch hrs.",
-      "TIKTOK IS THE ONLY GROWING SOCIAL (+4 to 100; IG flat at 54) - pull TikTok per-post views from Zernio next week to confirm before shifting effort.",
-      "AUDIT PINTEREST: 6+ weeks with no reportable data - confirm pins are actually publishing or stop spending time on it."
+      "MOVE QUEUE_JAN2027 INTO QUEUE BEFORE DEC 24 (needs Uri's OK): post_daily.py reads only Queue, and Xmas clips run out ~Dec 24. Without this, all 3 platforms go silent over the holidays.",
+      "RENDER ~10-15 ACOUSTIC GUITAR JAZZ CLIPS for the Jan 4 launch: 18 Jan clips = ~9 days, so they run out about Jan 3.",
+      "USE ONLY THE TOP CAPTION FORMULAS: 'cafe sound you didn't know you needed' (140), 'for your work session' (111), 'Cozy cafe, [scene], acoustic guitar' (92), '+ coffee = perfect morning' (3:22 AVD). Drop 'Wrap presents to this' (24) and 'Headphones on' (42) styles.",
+      "TIKTOK/IG ARE FLAT (+2 each): pull per-post views from Zernio (live API not reachable from the VM - needs a Chrome run or a Mac-side script) before shifting effort between platforms.",
+      "DECIDE ON PINTEREST: 7+ weeks with no reportable data - confirm pins are publishing, or stop spending time on it."
     ]
   }
 }
